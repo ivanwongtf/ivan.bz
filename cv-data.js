@@ -562,102 +562,94 @@ const CV_DATA = {
     ]
   },
   "personal": {
-    "name": "Foxly Invest",
+    "name": "Foxly Super Agent",
     "icon": "trending-up",
     "description": {
-      "en": "A full-stack AI-powered investment portfolio platform delivering personalised news summaries, market insights, and portfolio analysis. Launched in 2025 with hundreds of MAU across iOS, Android, and Web — with paying subscribers since January 2026. Built from the ground up as a production-grade microservices system.",
-      "zh-CN": "一款全栈式 AI 投资组合平台,提供个性化新闻摘要、市场洞察与组合分析。2025 年上线,iOS、Android 与 Web 端合计数百月活;自 2026 年 1 月起拥有付费订阅用户。从零开始构建,采用生产级微服务架构。",
-      "zh-TW": "一款全棧式 AI 投資組合平台,提供個人化新聞摘要、市場洞察與組合分析。2025 年上線,iOS、Android 與 Web 端合計數百月活;自 2026 年 1 月起擁有付費訂閱用戶。從零開始建構,採用生產級微服務架構。"
+      "en": "An always-on investment research desk built on the OpenCode SDK, which drives a multi-agent setup: a CIO orchestrator that delegates to a bench of specialist analysts (global macro, fundamental equity, industrial value-chain, systemic risk & contagion, portfolio construction, and a markets news desk). Because it runs 24/7, it continuously ingests and enriches market news, ranks it by materiality × graph-centrality, and publishes a live squawk feed, morning and closing notes, and desk briefs — all coordinated through a 238-tool Python MCP server (where deterministic quant lives in Python, so the LLM narrates and decides but never invents numbers) and a Neo4j ownership/contagion graph (so it can trace how a shock transmits across the portfolio). It's delivered as a web desk plus a public MCP tier (so external AI clients can consume it), and has carried the Foxly line through paying users.",
+      "zh-CN": "一款常驻投资研究台,基于 OpenCode SDK 构建,由此驱动多智能体架构:由 CIO 总指挥协调,向一组专业分析师分派任务(全球宏观、基本面股票、产业价值链、系统性风险与传染、组合构建与市场新闻台)。由于 7×24 小时不间断运行,它持续接入并增强市场新闻,按「重要性 × 图谱中心性」排序,并发布实时行情快讯、晨间与收盘笔记及研究简报——所有流程均由一个 238 项工具的 Python MCP 服务器协调(确定性量化在 Python 中完成,因此 LLM 只做叙述与决策,不凭空生成数字),并借助 Neo4j 股权/传染图谱(用于追踪冲击如何在投资组合内传导)。平台以 Web 研究台 + 公共 MCP 层对外交付(便于外部 AI 客户端消费),目前已有付费用户。",
+      "zh-TW": "一款常駐投資研究台,基於 OpenCode SDK 建構,由此驅動多智能體架構:由 CIO 總指揮協調,向一組專業分析師分派任務(全球宏觀、基本面股票、產業價值鏈、系統性風險與傳染、組合建構與市場新聞台)。由於 7×24 小時不中斷運行,它持續接入並增強市場新聞,按「重要性 × 圖譜中心性」排序,並發布即時行情快訊、晨間與收盤筆記及研究簡報——所有流程均由一個 238 項工具的 Python MCP 伺服器協調(確定性量化在 Python 中完成,因此 LLM 只做敘述與決策,不憑空生成數字),並借助 Neo4j 股權/傳染圖譜(用於追蹤衝擊如何在投資組合內傳導)。平台以 Web 研究台 + 公共 MCP 層對外交付(便於外部 AI 客戶端消費),目前已有付費用戶。"
     },
     "url": "https://www.foxlyinvest.com/",
     "details": [
       {
         "title": {
-          "en": "System Architecture",
-          "zh-CN": "系统架构",
-          "zh-TW": "系統架構"
+          "en": "Multi-Agent Architecture",
+          "zh-CN": "多智能体架构",
+          "zh-TW": "多智能體架構"
         },
         "icon": "layout-grid",
         "accentColor": "cyan",
         "terminalTitle": "architecture.yaml",
         "bullets": [
           {
-            "en": "Microservice architecture with Go and Python backend services",
-            "zh-CN": "微服务架构,后端服务以 Go 与 Python 实现",
-            "zh-TW": "微服務架構,後端服務以 Go 與 Python 實作"
+            "en": "Multi-agent runtime on the OpenCode SDK — a CIO orchestrator delegates to a bench of specialist sub-agents (macro, equity, value-chain, risk, portfolio, news) with per-agent prompts and tool scopes",
+            "zh-CN": "基于 OpenCode SDK 的多智能体运行时——CIO 总指挥向一组专业子智能体(宏观、股票、价值链、风险、组合、新闻)分派任务,每个智能体有独立的提示词与工具权限",
+            "zh-TW": "基於 OpenCode SDK 的多智能體執行時——CIO 總指揮向一組專業子智能體(宏觀、股票、價值鏈、風險、組合、新聞)分派任務,每個智能體有獨立的提示詞與工具權限"
           },
           {
-            "en": "Deployed on a production-grade Kubernetes cluster",
-            "zh-CN": "部署于生产级 Kubernetes 集群",
-            "zh-TW": "部署於生產級 Kubernetes 叢集"
+            "en": "238-tool Python MCP server (Model Context Protocol) is the numeric authority — deterministic quant lives in Python, the LLM calls tools for figures and narrates the reasoning, so no number is invented by the model",
+            "zh-CN": "238 项工具的 Python MCP(模型上下文协议)服务器是数值权威——确定性量化在 Python 中完成,LLM 通过工具获取数字并叙述推理过程,因此模型不凭空生成数字",
+            "zh-TW": "238 項工具的 Python MCP(模型情境協定)伺服器是數值權威——確定性量化在 Python 中完成,LLM 透過工具獲取數字並敘述推理過程,因此模型不憑空生成數字"
           },
           {
-            "en": "Web, Android, and iOS client applications",
-            "zh-CN": "Web、Android 与 iOS 客户端应用",
-            "zh-TW": "Web、Android 與 iOS 用戶端應用"
+            "en": "Neo4j ownership/contagion graph (ownership, supply, competition edges) — the risk agent walks it to score how a shock transmits across the portfolio",
+            "zh-CN": "Neo4j 股权/传染图谱(股权、供应、竞争关系)——风险智能体据此追踪冲击如何在投资组合内传导",
+            "zh-TW": "Neo4j 股權/傳染圖譜(股權、供應、競爭關係)——風險智能體據此追蹤衝擊如何在投資組合內傳導"
           },
           {
-            "en": "Real-time market data ingestion and news processing pipelines",
-            "zh-CN": "实时市场行情接入与新闻处理管线",
-            "zh-TW": "即時市場行情接入與新聞處理管線"
+            "en": "Delivered as a production web desk (Next.js) with per-user Auth0 identity, plus a public 70-tool MCP tier that exposes the desk to external AI clients",
+            "zh-CN": "以生产级 Web 研究台(Next.js)交付,支持按用户进行 Auth0 身份管理;另设一个 70 项工具的公共 MCP 层,便于外部 AI 客户端接入",
+            "zh-TW": "以生產級 Web 研究台(Next.js)交付,支援按使用者進行 Auth0 身分管理;另設一個 70 項工具的公共 MCP 層,便於外部 AI 客戶端接入"
           }
         ]
       },
       {
         "title": {
-          "en": "AI & Agent Workflows",
-          "zh-CN": "AI 与 Agent 工作流",
-          "zh-TW": "AI 與 Agent 工作流"
+          "en": "Always-On Pipeline & Intelligence",
+          "zh-CN": "常驻管线与智能",
+          "zh-TW": "常駐管線與智能"
         },
         "icon": "brain",
         "accentColor": "purple",
-        "terminalTitle": "ai-agents.py",
+        "terminalTitle": "pipeline.yaml",
         "bullets": [
           {
-            "en": "LangChain + LangGraph for LLM orchestration",
-            "zh-CN": "LangChain + LangGraph 用于 LLM 编排",
-            "zh-TW": "LangChain + LangGraph 用於 LLM 編排"
+            "en": "17 always-on scheduler jobs run 24/7 — continuously ingesting from yfinance, real-time X stream, SEC EDGAR RSS, web corroboration, and Polymarket expectations",
+            "zh-CN": "17 个常驻调度任务 7×24 小时运行——持续从 yfinance、实时 X 流、SEC EDGAR RSS、网页交叉验证及 Polymarket 预期中接入数据",
+            "zh-TW": "17 個常駐調度任務 7×24 小時運行——持續從 yfinance、即時 X 串流、SEC EDGAR RSS、網頁交叉驗證及 Polymarket 預期中接入數據"
           },
           {
-            "en": "MCP (Model Context Protocol) for agent tooling",
-            "zh-CN": "MCP(模型上下文协议)用于 agent 工具调用",
-            "zh-TW": "MCP(模型情境協定)用於 agent 工具調用"
+            "en": "Materiality × graph-centrality triage — news events are scored by how important they are AND how central the affected companies are in the ownership/contagion graph, so the desk surfaces what actually moves the portfolio",
+            "zh-CN": "「重要性 × 图谱中心性」排序——新闻事件按重要性及其所涉公司在股权/传染图谱中的中心程度评分,从而让研究台呈现真正影响投资组合的信息",
+            "zh-TW": "「重要性 × 圖譜中心性」排序——新聞事件按重要性及其所涉公司在股權/傳染圖譜中的中心程度評分,從而讓研究台呈現真正影響投資組合的信息"
           },
           {
-            "en": "RAG pipeline with vector DB for knowledge retrieval",
-            "zh-CN": "采用向量数据库的 RAG 管线进行知识检索",
-            "zh-TW": "採用向量資料庫的 RAG 管線進行知識檢索"
+            "en": "Live squawk feed + morning/closing notes — the desk publishes a real-time stream of material events, plus structured morning briefs and end-of-day summaries for each coverage desk",
+            "zh-CN": "实时快讯流 + 晨间/收盘笔记——研究台发布重大事件的实时流,并为每个覆盖台提供结构化的晨间简报与日终摘要",
+            "zh-TW": "即時快訊串流 + 晨間/收盤筆記——研究台發布重大事件的即時串流,並為每個覆蓋台提供結構化的晨間簡報與日終摘要"
           },
           {
-            "en": "Claude & OpenAI APIs for multi-model inference",
-            "zh-CN": "整合 Claude 与 OpenAI API,实现多模型推理",
-            "zh-TW": "整合 Claude 與 OpenAI API,實現多模型推理"
-          },
-          {
-            "en": "AI-powered news summaries and portfolio insights",
-            "zh-CN": "AI 驱动的新闻摘要与投资组合洞察",
-            "zh-TW": "AI 驅動的新聞摘要與投資組合洞察"
+            "en": "Institutional desk model — Overview, Macro, Companies, Value Chains, Risk & Contagion, Squawk, Morning Note, and The Book (position sizing), each backed by a dedicated agent and data pipeline",
+            "zh-CN": "机构研究台模型——涵盖概览、宏观、个股、价值链、风险与传染、快讯、晨间笔记与仓位管理,每个板块均有专属智能体与数据管线支撑",
+            "zh-TW": "機構研究台模型——涵蓋概覽、宏觀、個股、價值鏈、風險與傳染、快訊、晨間筆記與倉位管理,每個板塊均有專屬智能體與數據管線支撐"
           }
         ]
       }
     ],
     "tags": [
-      { "label": "Go", "color": "cyan" },
       { "label": "Python", "color": "cyan" },
-      { "label": "Kubernetes", "color": "cyan" },
-      { "label": "LangChain", "color": "cyan" },
-      { "label": "LangGraph", "color": "cyan" },
+      { "label": "OpenCode", "color": "purple" },
       { "label": "MCP", "color": "cyan" },
-      { "label": "RAG", "color": "cyan" },
-      { "label": "Claude API", "color": "purple" },
-      { "label": "OpenAI API", "color": "purple" },
-      { "label": "React", "color": "purple" },
-      { "label": "Android", "color": "purple" },
-      { "label": "iOS", "color": "purple" },
-      { "label": "Microservices", "color": "green" },
+      { "label": "Multi-Agent", "color": "purple" },
+      { "label": "LLM", "color": "purple" },
       { "label": "AI Agents", "color": "green" },
-      { "label": "Vector DB", "color": "green" }
-    ]
+      { "label": "Neo4j", "color": "cyan" },
+      { "label": "Next.js", "color": "cyan" },
+      { "label": "React", "color": "cyan" },
+      { "label": "Kubernetes", "color": "cyan" },
+      { "label": "GitOps", "color": "green" },
+      { "label": "Auth0", "color": "green" }
+    ],
   },
   "skills": [
     {
@@ -730,7 +722,7 @@ const CV_DATA = {
         { "name": "AI Agents", "lucide": "users" },
         { "name": "MCP", "lucide": "wrench" },
         { "name": "Agentic Workflows", "lucide": "code" },
-        { "name": "Claude Code SDK", "lucide": "bot" }
+        { "name": "OpenCode SDK", "lucide": "bot" }
       ]
     },
     {
@@ -996,7 +988,7 @@ const I18N = {
             [["  Infra:   ","m",0],["Kubernetes · Terraform · Helm · FluxCD · Spacelift","c"]],
             [["  Monitor: ","m",0],["Prometheus · Grafana · Thanos · Loki · Fluentd","c"]],
             [["  Dev:     ","m",0],["Go · Rust · Python · Bash · React · gRPC","g"]],
-            [["  AI/ML:   ","m",0],["LangChain · LangGraph · Claude API · RAG · MCP","p"]],
+            [["  AI/ML:   ","m",0],["OpenCode SDK · Multi-Agent · MCP · RAG · Neo4j","p"]],
             [["  Cloud:   ","m",0],["AWS (SA Pro) · EKS · Nitro Enclaves · Azure SGX","p"]]
           ]
         },
@@ -1007,9 +999,9 @@ const I18N = {
             [["50+ MCP tools, Slack relay. ","m"],["Echobot","g"],[" is its front-end.","m"]],
             [["Echo Bot","g"],[" — AI Slack assistant that learns your style and","m"]],
             [["replies on your behalf. RBAC knowledge system + ","m"],["RAG","g"],[" + ","m"],["Claude API","g"],[".","m"]],
-            [["Foxly Invest","g"],[" — personal AI investment platform.","m"]],
-            [["Microservice backend in Go & Python on K8s, with ","m"],["LangChain","g"],[" + ","m"],["MCP","g"]],
-            [["for AI-powered portfolio insights. Web, Android & iOS.","m"]]
+            [["Foxly Super Agent","g"],[" — always-on investment research desk built on the ","m"],["OpenCode SDK","g"]],
+            [["Multi-agent CIO orchestrator, 238-tool Python MCP numeric authority, ","m"],["Neo4j","g"],[" ownership/contagion graph.","m"]],
+            [["Production web desk (","m"],["Next.js","g"],[") + per-user ","m"],["Auth0","g"],[" + public 70-tool MCP tier.","m"]]
           ]
         },
         {
@@ -1112,7 +1104,7 @@ const I18N = {
             [["  基础架构: ","m",0],["Kubernetes · Terraform · Helm · FluxCD · Spacelift","c"]],
             [["  监控:    ","m",0],["Prometheus · Grafana · Thanos · Loki · Fluentd","c"]],
             [["  开发:    ","m",0],["Go · Rust · Python · Bash · React · gRPC","g"]],
-            [["  AI/ML:   ","m",0],["LangChain · LangGraph · Claude API · RAG · MCP","p"]],
+            [["  AI/ML:   ","m",0],["OpenCode SDK · Multi-Agent · MCP · RAG · Neo4j","p"]],
             [["  云:      ","m",0],["AWS (SA Pro) · EKS · Nitro Enclaves · Azure SGX","p"]]
           ]
         },
@@ -1123,9 +1115,9 @@ const I18N = {
             [["50+ MCP 工具、Slack 中继,","m"],["Echobot","g"],[" 即其前端。","m"]],
             [["Echo Bot","g"],[" —— 学习你说话风格并代替你回复的 AI Slack 助手","m"]],
             [["基于 RBAC 知识体系 + ","m"],["RAG","g"],[" + ","m"],["Claude API","g"],["。","m"]],
-            [["Foxly Invest","g"],[" —— 个人 AI 投资平台。","m"]],
-            [["微服务后端用 Go 与 Python 部署于 K8s,采用 ","m"],["LangChain","g"],[" + ","m"],["MCP","g"]],
-            [["实现 AI 驱动的组合洞察,覆盖 Web、Android 与 iOS。","m"]]
+            [["Foxly Super Agent","g"],[" —— 基于 ","m"],["OpenCode SDK","g"],[" 构建的常驻投资研究台。","m"]],
+            [["多智能体 CIO 总指挥、238 项工具 Python MCP 数值权威、","m"],["Neo4j","g"],[" 股权/传染图谱。","m"]],
+            [["生产级 Web 研究台(","m"],["Next.js","g"],[") + 按用户 ","m"],["Auth0","g"],[" + 70 项工具公共 MCP 层。","m"]]
           ]
         },
         {
@@ -1228,7 +1220,7 @@ const I18N = {
             [["  基礎架構: ","m",0],["Kubernetes · Terraform · Helm · FluxCD · Spacelift","c"]],
             [["  監控:    ","m",0],["Prometheus · Grafana · Thanos · Loki · Fluentd","c"]],
             [["  開發:    ","m",0],["Go · Rust · Python · Bash · React · gRPC","g"]],
-            [["  AI/ML:   ","m",0],["LangChain · LangGraph · Claude API · RAG · MCP","p"]],
+            [["  AI/ML:   ","m",0],["OpenCode SDK · Multi-Agent · MCP · RAG · Neo4j","p"]],
             [["  雲端:    ","m",0],["AWS (SA Pro) · EKS · Nitro Enclaves · Azure SGX","p"]]
           ]
         },
@@ -1239,9 +1231,9 @@ const I18N = {
             [["50+ MCP 工具、Slack 中繼,","m"],["Echobot","g"],[" 即其前端。","m"]],
             [["Echo Bot","g"],[" —— 學習你說話風格並代替你回覆的 AI Slack 助手","m"]],
             [["基於 RBAC 知識體系 + ","m"],["RAG","g"],[" + ","m"],["Claude API","g"],["。","m"]],
-            [["Foxly Invest","g"],[" —— 個人 AI 投資平台。","m"]],
-            [["微服務後端以 Go 與 Python 部署於 K8s,採用 ","m"],["LangChain","g"],[" + ","m"],["MCP","g"]],
-            [["實現 AI 驅動的組合洞察,涵蓋 Web、Android 與 iOS。","m"]]
+            [["Foxly Super Agent","g"],[" —— 基於 ","m"],["OpenCode SDK","g"],[" 建構的常駐投資研究台。","m"]],
+            [["多智能體 CIO 總指揮、238 項工具 Python MCP 數值權威、","m"],["Neo4j","g"],[" 股權/傳染圖譜。","m"]],
+            [["生產級 Web 研究台(","m"],["Next.js","g"],[") + 按使用者 ","m"],["Auth0","g"],[" + 70 項工具公共 MCP 層。","m"]]
           ]
         },
         {

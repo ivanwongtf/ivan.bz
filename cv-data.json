@@ -440,98 +440,49 @@
     ]
   },
   "personal": {
-    "name": "Foxly Invest",
+    "name": "Foxly Super Agent",
     "icon": "trending-up",
-    "description": "A full-stack AI-powered investment portfolio platform delivering personalised news summaries, market insights, and portfolio analysis. Launched in 2025 with hundreds of MAU across iOS, Android, and Web — with paying subscribers since January 2026. Built from the ground up as a production-grade microservices system.",
+    "description": "An always-on investment research desk built on the OpenCode SDK, which drives a multi-agent setup: a CIO orchestrator that delegates to a bench of specialist analysts. Because it runs 24/7, it continuously ingests and enriches market news, ranks it by materiality × graph-centrality, and publishes a live squawk feed, morning and closing notes, and desk briefs — all coordinated through a 238-tool Python MCP server (where deterministic quant lives in Python, so the LLM narrates and decides but never invents numbers) and a Neo4j ownership/contagion graph (so it can trace how a shock transmits across the portfolio). It's delivered as a web desk plus a public MCP tier (so external AI clients can consume it), and has carried the Foxly line through paying users.",
     "url": "https://www.foxlyinvest.com/",
     "details": [
       {
-        "title": "System Architecture",
+        "title": "Multi-Agent Architecture",
         "icon": "layout-grid",
         "accentColor": "cyan",
         "terminalTitle": "architecture.yaml",
         "bullets": [
-          "Microservice architecture with Go and Python backend services",
-          "Deployed on a production-grade Kubernetes cluster",
-          "Web, Android, and iOS client applications",
-          "Real-time market data ingestion and news processing pipelines"
+          "Multi-agent runtime on the OpenCode SDK — a CIO orchestrator delegates to a bench of specialist sub-agents (macro, equity, value-chain, risk, portfolio, news) with per-agent prompts and tool scopes",
+          "238-tool Python MCP server (Model Context Protocol) is the numeric authority — deterministic quant lives in Python, the LLM calls tools for figures and narrates the reasoning, so no number is invented by the model",
+          "Neo4j ownership/contagion graph (ownership, supply, competition edges) — the risk agent walks it to score how a shock transmits across the portfolio",
+          "Delivered as a production web desk (Next.js) with per-user Auth0 identity, plus a public 70-tool MCP tier that exposes the desk to external AI clients"
         ]
       },
       {
-        "title": "AI & Agent Workflows",
+        "title": "Always-On Pipeline & Intelligence",
         "icon": "brain",
         "accentColor": "purple",
-        "terminalTitle": "ai-agents.py",
+        "terminalTitle": "pipeline.yaml",
         "bullets": [
-          "LangChain + LangGraph for LLM orchestration",
-          "MCP (Model Context Protocol) for agent tooling",
-          "RAG pipeline with vector DB for knowledge retrieval",
-          "Claude & OpenAI APIs for multi-model inference",
-          "AI-powered news summaries and portfolio insights"
+          "17 always-on scheduler jobs run 24/7 — continuously ingesting from yfinance, real-time X stream, SEC EDGAR RSS, web corroboration, and Polymarket expectations",
+          "Materiality × graph-centrality triage — news events are scored by how important they are AND how central the affected companies are in the ownership/contagion graph, so the desk surfaces what actually moves the portfolio",
+          "Live squawk feed + morning/closing notes — the desk publishes a real-time stream of material events, plus structured morning briefs and end-of-day summaries for each coverage desk",
+          "Institutional desk model — Overview, Macro, Companies, Value Chains, Risk & Contagion, Squawk, Morning Note, and The Book (position sizing), each backed by a dedicated agent and data pipeline"
         ]
       }
     ],
     "tags": [
-      {
-        "label": "Go",
-        "color": "cyan"
-      },
-      {
-        "label": "Python",
-        "color": "cyan"
-      },
-      {
-        "label": "Kubernetes",
-        "color": "cyan"
-      },
-      {
-        "label": "LangChain",
-        "color": "cyan"
-      },
-      {
-        "label": "LangGraph",
-        "color": "cyan"
-      },
-      {
-        "label": "MCP",
-        "color": "cyan"
-      },
-      {
-        "label": "RAG",
-        "color": "cyan"
-      },
-      {
-        "label": "Claude API",
-        "color": "purple"
-      },
-      {
-        "label": "OpenAI API",
-        "color": "purple"
-      },
-      {
-        "label": "React",
-        "color": "purple"
-      },
-      {
-        "label": "Android",
-        "color": "purple"
-      },
-      {
-        "label": "iOS",
-        "color": "purple"
-      },
-      {
-        "label": "Microservices",
-        "color": "green"
-      },
-      {
-        "label": "AI Agents",
-        "color": "green"
-      },
-      {
-        "label": "Vector DB",
-        "color": "green"
-      }
+      { "label": "Python", "color": "cyan" },
+      { "label": "OpenCode", "color": "purple" },
+      { "label": "MCP", "color": "cyan" },
+      { "label": "Multi-Agent", "color": "purple" },
+      { "label": "LLM", "color": "purple" },
+      { "label": "AI Agents", "color": "green" },
+      { "label": "Neo4j", "color": "cyan" },
+      { "label": "Next.js", "color": "cyan" },
+      { "label": "React", "color": "cyan" },
+      { "label": "Kubernetes", "color": "cyan" },
+      { "label": "GitOps", "color": "green" },
+      { "label": "Auth0", "color": "green" }
     ]
   },
   "skills": [
@@ -662,7 +613,7 @@
           "lucide": "code"
         },
         {
-          "name": "Claude Code SDK",
+          "name": "OpenCode SDK",
           "lucide": "bot"
         }
       ]
