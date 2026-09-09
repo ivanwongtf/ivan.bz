@@ -1000,7 +1000,8 @@ const I18N = {
             [["Echo Bot","g"],[" — AI Slack assistant that learns your style and","m"]],
             [["replies on your behalf. RBAC knowledge system + ","m"],["RAG","g"],[" + ","m"],["Claude API","g"],[".","m"]],
             [["Foxly Super Agent","g"],[" — always-on investment research desk built on the ","m"],["OpenCode SDK","g"]],
-            [["Multi-agent CIO orchestrator, 238-tool Python MCP numeric authority, ","m"],["Neo4j","g"],[" ownership/contagion graph.","m"]],
+            [["Multi-agent CIO orchestrator, 238-tool Python MCP numeric authority.","m"]],
+            [["Neo4j","g"],[" ownership/contagion graph.","m"]],
             [["Production web desk (","m"],["Next.js","g"],[") + per-user ","m"],["Auth0","g"],[" + public 70-tool MCP tier.","m"]]
           ]
         },
@@ -1116,7 +1117,8 @@ const I18N = {
             [["Echo Bot","g"],[" —— 学习你说话风格并代替你回复的 AI Slack 助手","m"]],
             [["基于 RBAC 知识体系 + ","m"],["RAG","g"],[" + ","m"],["Claude API","g"],["。","m"]],
             [["Foxly Super Agent","g"],[" —— 基于 ","m"],["OpenCode SDK","g"],[" 构建的常驻投资研究台。","m"]],
-            [["多智能体 CIO 总指挥、238 项工具 Python MCP 数值权威、","m"],["Neo4j","g"],[" 股权/传染图谱。","m"]],
+            [["多智能体 CIO 总指挥、238 项工具 Python MCP 数值权威。","m"]],
+            [["Neo4j","g"],[" 股权/传染图谱。","m"]],
             [["生产级 Web 研究台(","m"],["Next.js","g"],[") + 按用户 ","m"],["Auth0","g"],[" + 70 项工具公共 MCP 层。","m"]]
           ]
         },
@@ -1232,7 +1234,8 @@ const I18N = {
             [["Echo Bot","g"],[" —— 學習你說話風格並代替你回覆的 AI Slack 助手","m"]],
             [["基於 RBAC 知識體系 + ","m"],["RAG","g"],[" + ","m"],["Claude API","g"],["。","m"]],
             [["Foxly Super Agent","g"],[" —— 基於 ","m"],["OpenCode SDK","g"],[" 建構的常駐投資研究台。","m"]],
-            [["多智能體 CIO 總指揮、238 項工具 Python MCP 數值權威、","m"],["Neo4j","g"],[" 股權/傳染圖譜。","m"]],
+            [["多智能體 CIO 總指揮、238 項工具 Python MCP 數值權威。","m"]],
+            [["Neo4j","g"],[" 股權/傳染圖譜。","m"]],
             [["生產級 Web 研究台(","m"],["Next.js","g"],[") + 按使用者 ","m"],["Auth0","g"],[" + 70 項工具公共 MCP 層。","m"]]
           ]
         },
