@@ -1003,6 +1003,8 @@ const I18N = {
         {
           "q": "Any other notable projects?",
           "lines": [
+            [["DevOps Agent","g"],[" — always-on multi-agent DevOps platform: ","m"]],
+            [["50+ MCP tools, Slack relay. ","m"],["Echobot","g"],[" is its front-end.","m"]],
             [["Echo Bot","g"],[" — AI Slack assistant that learns your style and","m"]],
             [["replies on your behalf. RBAC knowledge system + ","m"],["RAG","g"],[" + ","m"],["Claude API","g"],[".","m"]],
             [["Foxly Invest","g"],[" — personal AI investment platform.","m"]],
@@ -1117,6 +1119,8 @@ const I18N = {
         {
           "q": "还有哪些值得一提的项目?",
           "lines": [
+            [["DevOps 智能体","g"],[" —— 常驻多智能体 DevOps 平台: ","m"]],
+            [["50+ MCP 工具、Slack 中继,","m"],["Echobot","g"],[" 即其前端。","m"]],
             [["Echo Bot","g"],[" —— 学习你说话风格并代替你回复的 AI Slack 助手","m"]],
             [["基于 RBAC 知识体系 + ","m"],["RAG","g"],[" + ","m"],["Claude API","g"],["。","m"]],
             [["Foxly Invest","g"],[" —— 个人 AI 投资平台。","m"]],
@@ -1231,6 +1235,8 @@ const I18N = {
         {
           "q": "還有哪些值得一提的專案?",
           "lines": [
+            [["DevOps 智能體","g"],[" —— 常駐多智能體 DevOps 平台: ","m"]],
+            [["50+ MCP 工具、Slack 中繼,","m"],["Echobot","g"],[" 即其前端。","m"]],
             [["Echo Bot","g"],[" —— 學習你說話風格並代替你回覆的 AI Slack 助手","m"]],
             [["基於 RBAC 知識體系 + ","m"],["RAG","g"],[" + ","m"],["Claude API","g"],["。","m"]],
             [["Foxly Invest","g"],[" —— 個人 AI 投資平台。","m"]],
