@@ -676,6 +676,7 @@
       "authors": "Ivan Tsz Fung Wong, Sam Ng, Jason Lau",
       "conference": "2026 10th International Conference on Cryptography, Security and Privacy (CSP 2026)",
       "publisher": "IEEE",
+      "arxiv": "https://arxiv.org/abs/2612.36196",
       "status": "Accepted",
       "abstract": "Trusted Execution Environments (TEEs) provide hardware-rooted confidentiality, yet their native sealing mechanisms remain platform-specific. uDDS is a Universal Distributed Data Sealing framework that provides a single, unified sealing interface across heterogeneous TEEs while preserving data confidentiality even from the sealing service operator.",
       "contributions": [

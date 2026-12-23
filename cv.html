@@ -309,6 +309,9 @@
     .cv-dark .pub-authors { color: #94A3B8; font-size: 8px; margin-bottom: 2px; }
     .cv-dark .pub-authors .first-author { color: #00FFFF; }
     .cv-dark .pub-venue { color: #94A3B8; font-size: 7px; margin-bottom: 3px; }
+    .cv-dark .pub-arxiv { margin-bottom: 3px; }
+    .cv-dark .pub-arxiv a { color: #22D3EE; font-size: 7px; text-decoration: none; }
+    .cv-dark .pub-arxiv a:hover { text-decoration: underline; }
     .cv-dark .pub-abstract { color: #94A3B8; font-size: 8px; line-height: 1.4; }
 
     .cv-dark .edu-card {
@@ -613,6 +616,9 @@
     .cv-formal .fml-pub-card .fml-pub-authors { font-size: 7.5px; color: #64748b; margin-bottom: 1px; }
     .cv-formal .fml-pub-card .fml-pub-authors .fml-author-highlight { color: #0ea5e9; font-weight: 600; }
     .cv-formal .fml-pub-card .fml-pub-venue { font-size: 7px; color: #94a3b8; margin-bottom: 3px; font-style: italic; }
+    .cv-formal .fml-pub-card .fml-pub-arxiv { margin-bottom: 2px; }
+    .cv-formal .fml-pub-card .fml-pub-arxiv a { color: #0ea5e9; font-size: 7px; text-decoration: none; }
+    .cv-formal .fml-pub-card .fml-pub-arxiv a:hover { text-decoration: underline; }
     .cv-formal .fml-pub-card .fml-pub-abstract { font-size: 7.5px; color: #475569; line-height: 1.45; }
 
     /* Formal education / cert */
@@ -825,7 +831,7 @@
     </div>
   </div>
 
-  <script src="cv-data.js?v=20260909-4"></script>
+  <script src="cv-data.js?v=20261223-1"></script>
   <script>
     // ── i18n state ─────────────────────────────────────────────────
     let currentLang = getLang();
@@ -1032,6 +1038,7 @@
           <div class="pub-title">${pub.title}</div>
           <div class="pub-authors">${authorHtml}</div>
           <div class="pub-venue">${pub.status} — ${pub.conference}<br>${pub.publisher} &middot; ${venueSuffix}</div>
+          ${pub.arxiv ? `<div class="pub-arxiv"><a href="${pub.arxiv}" target="_blank" rel="noopener">${pub.arxiv.replace('https://arxiv.org/abs/', 'arXiv:')}</a></div>` : ''}
           <div class="pub-abstract">${pub.abstract}</div>
         </div>`;
       }).join('');
@@ -1177,6 +1184,7 @@
           <div class="fml-pub-title">${pub.title}</div>
           <div class="fml-pub-authors">${authorHtml}</div>
           <div class="fml-pub-venue">${pub.status} — ${pub.conference} &middot; ${pub.publisher} &middot; 2026</div>
+          ${pub.arxiv ? `<div class="fml-pub-arxiv"><a href="${pub.arxiv}" target="_blank" rel="noopener">${pub.arxiv.replace('https://arxiv.org/abs/', 'arXiv:')}</a></div>` : ''}
           <div class="fml-pub-abstract">${pub.abstract}</div>
         </div>`;
       }).join('');

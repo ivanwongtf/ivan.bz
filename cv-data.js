@@ -766,6 +766,7 @@ const CV_DATA = {
       "authors": "Ivan Tsz Fung Wong, Sam Ng, Jason Lau",
       "conference": "2026 10th International Conference on Cryptography, Security and Privacy (CSP 2026)",
       "publisher": "IEEE",
+      "arxiv": "https://arxiv.org/abs/2612.36196",
       "status": {
         "en": "Accepted",
         "zh-CN": "已录用",

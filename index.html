@@ -513,7 +513,7 @@
 
   <!-- ========== SCRIPTS ========== -->
   <!-- CV data as JS variable (works on file:// protocol; fetch used first when served over HTTP) -->
-  <script src="cv-data.js?v=20260909-6"></script>
+  <script src="cv-data.js?v=20261223-1"></script>
   <script>
     // --- Active language (default English, persisted in localStorage) ---
     let currentLang = getLang();
@@ -819,7 +819,8 @@
                   <h3 class="font-heading font-bold text-text-primary text-xl mb-1">${pub.title}</h3>
                   <p class="text-text-muted text-sm font-mono mb-3">${authorHtml}</p>
                   <p class="text-text-muted text-xs font-mono mb-1">${pub.status} — ${pub.conference}</p>
-                  <p class="text-text-muted text-xs font-mono mb-4">${pub.publisher} · ${(I18N[currentLang] || I18N.en).publications.venueSuffix}</p>
+                  <p class="text-text-muted text-xs font-mono mb-2">${pub.publisher} · ${(I18N[currentLang] || I18N.en).publications.venueSuffix}</p>
+                  ${pub.arxiv ? `<p class="font-mono text-xs mb-4"><span class="text-green">$</span> cat paper.url <span class="text-text-muted">-&gt;</span> <a href="${pub.arxiv}" target="_blank" rel="noopener" class="text-cyan hover:underline">${pub.arxiv.replace(/^https?:\/\//, '')}</a></p>` : ''}
                 </div>
               </div>
               <div class="mb-6">
